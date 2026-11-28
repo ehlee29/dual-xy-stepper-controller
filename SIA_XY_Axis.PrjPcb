@@ -615,6 +615,20 @@ OutputDocumentPath1=
 OutputVariantName1=[No Variations]
 OutputDefault1=0
 PageOptions1=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter|PaperIndex=1
+Configuration1_Name1=ColumnNameFormat
+Configuration1_Item1=CaptionAsName
+Configuration1_Name2=ForceUpdateSettings
+Configuration1_Item2=False
+Configuration1_Name3=General
+Configuration1_Item3=OpenExported=False|AddToProject=False|ReportBOMViolationsInMessages=False|ForceFit=False|NotFitted=False|Database=False|DatabasePriority=False|IncludePcbData=False|IncludeVaultData=False|IncludeCloudData=False|IncludeDocumentData=True|IncludeAlternatives=False|ShowExportOptions=True|TemplateFilename=|TemplateVaultGuid=|TemplateItemGuid=|TemplateRevisionGuid=|BatchMode=5|FormWidth=1200|FormHeight=710|SupplierProdQty=1|SupplierAutoQty=False|SupplierUseCachedPricing=False|SupplierCurrency=USD|SolutionsPerItem=1|SuppliersPerSolution=1|ViewType=0|BomSetName=
+Configuration1_Name4=GroupOrder
+Configuration1_Item4=Comment=True|Footprint=True
+Configuration1_Name5=SortOrder
+Configuration1_Item5=Designator=Up|Comment=Up|Footprint=Up
+Configuration1_Name6=VisibleOrder
+Configuration1_Item6=Comment=120|Description=120|Designator=120|Footprint=120|LibRef=120|Quantity=120|LCSC=100
+Configuration1_Name7=VisibleOrder_Flat
+Configuration1_Item7=Comment=120|Description=120|Designator=120|Footprint=120|LibRef=120|Quantity=120|LCSC=100
 OutputType2=BOM_ReportCompare
 OutputName2=BOM Compare
 OutputDocumentPath2=
@@ -1360,4 +1374,7 @@ ComparisonOptions5=Kind=Structure Class|MinPercent=75|MinMatch=3|ShowMatch=0|Use
 
 [SmartPDF]
 PageOptions=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter|PaperIndex=1
+
+[Parameter Manager Custom Column Order]
+<Schematic>=AddInBom,SupplierPart,Case/Package,"Channel ID",Color,ComponentLink1Description,ComponentLink1URL,ComponentLink2Description,ComponentLink2URL,"Contact Material","Contact Plating",ConvertToPcb,Core,"Current Rating","D/A Converter",Datasheet,DatasheetVersion,Device,Diameter,"Drive Type","Equivalent Series Resistance(ESR)",Features,"Flame Retardant Rating","FLASH Size (Prog) (kB)",FootprintName,"Group ID","Height - Seated (Max)","I/Os (High Current)",Interface,"Internal RAM Size (kB)","JLCPCB Part Class",LCSC,"LCSC Part Name",Manufacturer,"Manufacturer Part",ManufacturerPart,"Max Operating Temperature","Min Operating Temperature",ModelId,ModelName,ModelTransform,"Motor Drive Voltage(Vm)","Mounting Technology","Mounting Type","Number of Pins","Number of PINs Per Row","Number of Rows","Operating Frequency(F) (Processor speed) (MHz)","Operating Temperature","Operating Temperature Range","Output Current","Overload Voltage (Max)","Package Description","Package Reference",Packing,Pins,"Pins Structure",Pitch,"Plastic Material","Polarity type",Power,Power(Watts),"Reference Series","Reuse Block","Ripple Current","RoHS Compliant","Row Spacing","Step Resolution","Supplementary Features",Supplier,"Supplier Footprint","Supplier Part","Supply Voltage(Vcc) min (V)",Symbol,Technology,"Temperature Coefficient",Tolerance,Type,Value,"Voltage Rating",Voltage-Supply(Max),"X-Length of Bottom Edge on Board (Spacing Line)","Y-Width of Bottom Edge on Board","Z-Height of the Board"
 
