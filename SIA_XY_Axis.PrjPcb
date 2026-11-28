@@ -119,6 +119,74 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=WICBAZSB
 
+[Document5]
+DocumentPath=0603_STACK.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=AGRRGIGH
+
+[Document6]
+DocumentPath=0603_STACK.SCHLIB
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=OKRNOSDO
+
+[Document7]
+DocumentPath=24VCAP.pcbdoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=C4E3616E-7209-4EF6-9615-E951BC6CE3B3
+
+[Document8]
+DocumentPath=24VCAP.SCHLIB
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=BDZEISIO
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
@@ -1107,10 +1175,16 @@ NetClassManualEnabled=1
 NetClassSeparateForBusSections=0
 
 [LibraryUpdateOptions]
-SelectedOnly=0
+SelectedOnly=1
 UpdateVariants=1
 UpdateToLatestRevision=1
 PartTypes=0
+ComponentLibIdentifierKind0=Vault Name
+ComponentLibraryIdentifier0=Elliot Lee
+ComponentDesignItemID0=CMP-001-00018-6
+ComponentSymbolReference0=CAP-NP-2
+ComponentUpdate0=1
+ComponentIsDeviceSheet0=0
 FullReplace=1
 UpdateDesignatorLock=1
 UpdatePartIDLock=1
@@ -1124,6 +1198,49 @@ RemoveParameters=0
 AddModels=1
 RemoveModels=1
 UpdateCurrentModels=1
+ParameterName0=Capacitor Type
+ParameterUpdate0=1
+ParameterName1=Case/Package
+ParameterUpdate1=1
+ParameterName2=Comment
+ParameterUpdate2=1
+ParameterName3=Component Kind
+ParameterUpdate3=1
+ParameterName4=Description
+ParameterUpdate4=1
+ParameterName5=Library Reference
+ParameterUpdate5=1
+ParameterName6=Max Operating Temperature
+ParameterUpdate6=1
+ParameterName7=Min Operating Temperature
+ParameterUpdate7=1
+ParameterName8=Mounting Technology
+ParameterUpdate8=1
+ParameterName9=Pins
+ParameterUpdate9=1
+ParameterName10=Ripple Current
+ParameterUpdate10=1
+ParameterName11=Ripple Current (AC)
+ParameterUpdate11=1
+ParameterName12=RoHS Compliant
+ParameterUpdate12=1
+ParameterName13=Tolerance
+ParameterUpdate13=1
+ParameterName14=Value
+ParameterUpdate14=1
+ParameterName15=Voltage Rating
+ParameterUpdate15=1
+ModelTypeGroup0=PCBLIB
+ModelTypeUpdate0=1
+ModelType0=PCBLIB
+ModelName0=CAPC2013X95X50LL10T25
+ModelUpdate0=1
+ModelType1=PCBLIB
+ModelName1=CAPC2013X95X50ML10T25
+ModelUpdate1=1
+ModelType2=PCBLIB
+ModelName2=CAPC2013X95X50NL10T25
+ModelUpdate2=1
 
 [DatabaseUpdateOptions]
 SelectedOnly=0
