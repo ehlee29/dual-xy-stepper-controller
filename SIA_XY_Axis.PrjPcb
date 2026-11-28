@@ -187,6 +187,40 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=BDZEISIO
 
+[Document9]
+DocumentPath=JST XH 4-pin, B4B-XH-A(LF)(SN).schdoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=3E45EBA5-E058-4E17-AB03-4EF28EC375A7
+
+[Document10]
+DocumentPath=JST XH 4-pin, B4B-XH-A(LF)(SN).pcbdoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=A30A0D80-CA43-4313-A3F6-19215CB21AB8
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
