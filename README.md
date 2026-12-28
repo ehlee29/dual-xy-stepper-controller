@@ -1,0 +1,29 @@
+# Dual XY stepper controller
+
+A four-axis stepper motor controller board for a dual XY chip alignment stage. Designed by Elliot Lee for the Sia Lab at Columbia University.
+
+**Status:** schematics and part placement are done; final routing is in progress. The board has not been built yet.
+
+## Main parts
+
+| Block | Design |
+|---|---|
+| Microcontroller | STM32F411, 8 MHz crystal, SWD debug header |
+| Motor drivers | 4x TMC2130, SPI configuration plus STEP/DIR |
+| Power | 24 V input with fuse, reverse-polarity and surge protection; AP63203 buck converter to 3.3 V |
+| Connections | USB-C, 4 motor connectors, 4 limit switch inputs |
+| Board | 61.2 x 72.9 mm, 4 layers (signal, ground, power, signal), 122 parts |
+
+## Design decisions
+
+- **One driver layout used four times.** Each motor driver block has the same placement and routing.
+- **STEP pins chosen for routing.** Three STEP signals moved to other STM32 pins, which reduces the vias on their paths.
+- **Compact outline.** The board started at 80 x 80 mm and was reduced by placing the parts again around the power and signal flow.
+
+## Files
+
+Open `SIA_XY_Axis.PrjPcb` in Altium Designer. `Top.SchDoc` is the top sheet and `SIA_XY_PCB.PcbDoc` is the board.
+
+## History
+
+The commits and dates come from the original Altium project. The descriptions were written on Dec 28, 2026 by comparing the saved versions.
