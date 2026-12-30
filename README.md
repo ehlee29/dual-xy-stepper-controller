@@ -2,6 +2,13 @@
 
 A four-axis stepper motor controller board for a dual XY chip alignment stage. Designed by Elliot Lee for the Sia Lab at Columbia University.
 
+<p>
+  <img src="images/board-3d.png" height="380" alt="Tilted 3D view of the bare circuit board">
+  <img src="images/board-top.png" height="380" alt="Top view of the bare circuit board">
+</p>
+
+*The bare board in Altium's 3D view, before any parts are fitted.*
+
 **Status:** the design is finished. Schematics, layout and routing are complete, and the final design rule check found no shorts or unrouted connections. The first boards have not been ordered or tested yet.
 
 ## Main parts
