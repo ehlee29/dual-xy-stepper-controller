@@ -22,6 +22,8 @@ A four-axis stepper motor controller board for a dual XY chip alignment stage. D
 
 ## Files
 
+[`schematics.pdf`](schematics.pdf) shows the five schematic sheets, with no Altium needed. The driver sheet appears once and is used four times on the board.
+
 Open `SIA_XY_Axis.PrjPcb` in Altium Designer. `Top.SchDoc` is the top sheet and `SIA_XY_PCB.PcbDoc` is the board.
 
 ## History
