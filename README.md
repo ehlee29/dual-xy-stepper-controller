@@ -2,7 +2,7 @@
 
 A four-axis stepper motor controller board for a dual XY chip alignment stage. Designed by Elliot Lee for the Sia Lab at Columbia University.
 
-**Status:** schematics and part placement are done; final routing is in progress. The board has not been built yet.
+**Status:** the design is finished. Schematics, layout and routing are complete, and the final design rule check found no shorts or unrouted connections. The first boards have not been ordered or tested yet.
 
 ## Main parts
 
@@ -26,4 +26,4 @@ Open `SIA_XY_Axis.PrjPcb` in Altium Designer. `Top.SchDoc` is the top sheet and 
 
 ## History
 
-The commits and dates come from the original Altium project. The descriptions were written on Dec 28, 2026 by comparing the saved versions.
+The commits and dates come from the original Altium project. The descriptions were written on Dec 28 and Dec 30, 2026 by comparing the saved versions.
