@@ -1,6 +1,5 @@
 # Dual XY stepper controller
-
-A four-axis stepper motor controller board for a dual XY chip alignment stage. Designed by Elliot Lee for the Sia Lab at Columbia University.
+A four-axis stepper motor controller board for a machine that automates RNA extraction from blood plasma. Designed by Elliot Lee for the Sia Lab at Columbia University.
 
 <p>
   <img src="images/board-3d.png" width="55%" alt="Tilted 3D view of the bare circuit board">
