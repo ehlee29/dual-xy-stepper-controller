@@ -25,6 +25,9 @@ int main(void)
     float test6 = wait_calc(8800, step_calc(16000, 48000, 160000), 48000, 160000);
     printf("test6: %s, got %f\n", (fabs(test6 - 20.84) < 0.1) ? "PASS" : "FAIL", test6);
 
+    //tick_calc
+    prinf("test7: %s, got %f\n", (tick_calc(62.5) == 750 ? "PASS" : "FAIL", tick_calc(62.5)));
+    prinf("test8: %s, got %f\n", (tick_calc(21.1289) == 254 ? "PASS" : "FAIL", tick_calc(21.1289)));
 
     return 0;
 }

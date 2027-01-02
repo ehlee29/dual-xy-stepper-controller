@@ -50,3 +50,18 @@ float wait_calc(int st_num, st_data_t steps, int s_max, int a)
         return 1000000.0/s_max; //otherwise its in the terminal which is just the 1000000us/the steps, which gives the number of time bw each step
     }
 }
+
+/*
+ * TICK CALC for WAIT : take in wait in us and calc the ticks (assuming 8 prescaler for now form 96 MHZ)
+*/
+
+int tick_calc(float w)
+{
+    int ticks = round(w*(96.0/PRESCALER));
+    if(ticks > 65535)
+    {
+        return -1;
+    }
+    return ticks;
+}
+
