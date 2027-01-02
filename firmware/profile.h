@@ -15,3 +15,14 @@ typedef struct {
 st_data_t step_calc(int move_len, int s_max, int a);
 
 #endif
+
+/*
+ * WAIT B/W STEPS: speed up, max, slow down
+*/
+
+#ifndef W_DATA_H
+#define W_DATA_H
+
+float wait_calc(int st_num, st_data_t st_data, int s_max, int a);
+
+#endif
