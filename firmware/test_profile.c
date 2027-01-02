@@ -26,8 +26,8 @@ int main(void)
     printf("test6: %s, got %f\n", (fabs(test6 - 20.84) < 0.1) ? "PASS" : "FAIL", test6);
 
     //tick_calc
-    prinf("test7: %s, got %f\n", (tick_calc(62.5) == 750 ? "PASS" : "FAIL", tick_calc(62.5)));
-    prinf("test8: %s, got %f\n", (tick_calc(21.1289) == 254 ? "PASS" : "FAIL", tick_calc(21.1289)));
+    printf("test7: %s, got %i\n", (tick_calc(62.5) == 750) ? "PASS" : "FAIL", tick_calc(62.5));
+    printf("test8: %s, got %i\n", (tick_calc(21.1289) == 254) ? "PASS" : "FAIL", tick_calc(21.1289));
 
     return 0;
 }
